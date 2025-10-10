@@ -1,2 +1,2 @@
 # Xmas-Idle
-Christmas themed idle game.
+#Requires Pygame 2.6.0 
