@@ -1,11 +1,6 @@
 ## Xmas-Idle(Pygame)
 
 
-
-A minimal idle city builder prototype. Place houses to earn passive income, buy upgrades to multiply income, and use rebirths to gain a permanent income multiplier.
-
-
-
 ### Requirements
 
 - Python 3.9+
@@ -23,7 +18,7 @@ python main.py
 
 ### Controls
 
-- Click "Buy House" then click on the map to place a house (if you can afford it).
+- Click "Buy resident" (if you can afford it).
 - Click "Upgrade" to increase the global income multiplier; cost scales exponentially.
 - Click "Rebirth" to reset progress and gain a permanent rebirth multiplier.
 
