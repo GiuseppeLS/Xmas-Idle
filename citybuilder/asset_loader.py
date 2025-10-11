@@ -15,13 +15,14 @@ class AssetLoader:
 		base_dir = getattr(sys, "_MEIPASS", None) or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 		self.project_root = base_dir
 		self.cache: dict[str, pygame.Surface] = {}
-		# House mappings (dynamically add house, house2, house3, etc.)
-		house_mappings = {}
-		for i in range(1, 21):  # Support up to 20 house images
-			if i == 1:
-				house_mappings["house"] = os.path.join("Citybuilder", "Images", "Entity", "House.jpg")
-			else:
-				house_mappings[f"house{i}"] = os.path.join("Citybuilder", "Images", "Entity", f"House{i}.jpg")
+		# House mappings - updated to match actual file names
+		house_mappings = {
+			"house": os.path.join("Citybuilder", "Images", "Entity", "House.jpg"),
+			"house2": os.path.join("Citybuilder", "Images", "Entity", "House2.jpg"),
+			"house3": os.path.join("Citybuilder", "Images", "Entity", "House3.png"),
+			"house4": os.path.join("Citybuilder", "Images", "Entity", "House4.png"),
+			"house5": os.path.join("Citybuilder", "Images", "Entity", "House5.png"),
+		}
 
 		self.mapping = {
 			**house_mappings,

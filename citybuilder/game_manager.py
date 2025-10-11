@@ -102,13 +102,13 @@ class GameManager:
 		# Load house images (support multiple house levels)
 		self.house_images_base = []
 		self.house_images_scaled = []
-		# Load house images: house.jpg, house,2.jpg, house,3.jpg, house,4.jpg, house,5.jpg, etc.
-		for i in range(1, 21):  # house.jpg, house,2.jpg, ..., house,20.jpg
+		# Load house images: House.jpg, House2.jpg, House3.png, House4.png, House5.png
+		for i in range(1, 21):  # Load up to 20 house images
 			try:
 				if i == 1:
 					img_key = "house"
 				else:
-					img_key = f"house,{i}"
+					img_key = f"house{i}"
 				house_img = self.loader.load(img_key)
 				self.house_images_base.append(house_img)
 				self.house_images_scaled.append(None)  # Will be set in _scale_house_assets
