@@ -13,11 +13,20 @@ A minimal idle city builder prototype. Place houses to earn passive income, buy 
 
 
 
-### Run
+### Installation & Run
+
+#### Option 1: Run from Source
+Needs Python 3.9+ and dependencies installed.
 
 ```bash
+pip install -r requirements.txt
 python main.py
 ```
+
+#### Option 2: Download Windows Executable
+Download the latest `XmasIdleHouse.exe` from the [Releases](https://github.com/GiuseppeLS/Xmas-Idle/releases) section.
+
+Simply double-click the `.exe` file to play - no installation required!
 
 
 
